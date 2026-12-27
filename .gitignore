@@ -1,0 +1,6 @@
+build/
+web/node_modules/
+web/dist/
+web/src/wasm/
+__pycache__/
+.pytest_cache/
