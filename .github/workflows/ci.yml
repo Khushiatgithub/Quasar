@@ -27,7 +27,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: make -j4 CXXFLAGS="-O1 -g -fsanitize=address,undefined -fno-sanitize-recover=all"
-      - run: build/store 50 && build/fuzz 1 1000 && build/chaos 1 100
+      - run: build/store 50
+      - run: build/fuzz 1 1000
+      - run: build/chaos 1 100
       - run: pip install pytest && python -m pytest tests/test_server.py -q
 
   demo:

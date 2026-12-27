@@ -73,7 +73,7 @@ static void run(uint64_t seed, RaftOptions::Bug bug, bool skip_sync, Totals& tot
             }
             again(pick(8000));
         });
-        sim.at(sim.now + 600000, [&, c, again] {  // no answer: give up and try another node
+        sim.at(sim.now + 600000, [&, c, call, again] {  // no answer: give up and try another node
             if (clients[c].call == call) clients[c].target = (int)pick(o.nodes);
             again(0);
         });
