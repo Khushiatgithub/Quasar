@@ -149,7 +149,7 @@ export function App() {
             <li key={text}><svg viewBox="0 0 24 24" aria-hidden="true"><circle className={`message m${i}`} cx="12" cy="12" r={[4, 7, 7, 3.5, 10][i]} /></svg>{text}</li>
           ))}
         </ul>
-        <p><a href="https://github.com/Khushiatgithub/quasar">Source code, tests and measurements</a></p>
+        <p><a href="https://github.com/Khushiatgithub/Quasar">Source code, tests and measurements</a></p>
       </section>
     </main>
   );

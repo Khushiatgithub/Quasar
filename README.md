@@ -2,7 +2,7 @@
 
 A distributed key-value database written from scratch in C++20: Raft consensus, a log-structured storage engine that tunes itself, and a simulator that tries to break them.
 
-**[Try to break it in your browser](https://khushiatgithub.github.io/quasar/)**: kill servers, cut the network, and watch whether it ever loses a saved write. The page runs the real C++ code, compiled to WebAssembly.
+**[Try to break it in your browser](https://khushiatgithub.github.io/Quasar/)**: kill servers, cut the network, and watch whether it ever loses a saved write. The page runs the real C++ code, compiled to WebAssembly.
 
 ![Five servers in a ring, exchanging messages, with controls to kill the leader or cut it off](docs/demo.png)
 
